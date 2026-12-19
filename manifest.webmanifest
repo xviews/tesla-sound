@@ -1,0 +1,12 @@
+{
+  "name": "Tesla SOUND",
+  "short_name": "Tesla SOUND",
+  "description": "Motorklang für E-Autos, in Echtzeit berechnet",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#11171a",
+  "theme_color": "#11171a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
